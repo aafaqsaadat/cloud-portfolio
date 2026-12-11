@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=16" />
+  <link rel="stylesheet" href="style.css?v=18" />
 </head>
 <body>
   <!-- OPENING CINEMATIC INTRO (Plays on arrival with instant Skip Intro option) -->
@@ -240,28 +240,28 @@
             </article>
 
             <article class="case-card">
-              <figure class="case-media" data-zoom="esp32-hardware.jpg" data-caption="ESP32 Sound Detection &amp; Alert System — Hardware Prototype">
-                <img src="esp32-hardware.jpg" alt="ESP32 Sound Detection Hardware Circuit with Microphone, LCD and LEDs" loading="lazy" />
-                <span class="zoom-badge">Inspect ↗</span>
+              <figure class="case-media" data-zoom="esp32-hardware.jpg" data-caption="Wearable ESP32 Sound Detection &amp; Haptic Alert Band — MH Sound Sensor &amp; Vibration Actuator">
+                <img src="esp32-hardware.jpg" alt="Wearable ESP32 Sound Detection and Haptic Alert Wrist Strap Prototype" loading="lazy" />
+                <span class="zoom-badge">Inspect Hardware ↗</span>
               </figure>
               <div class="case-top">
-                <span class="service-tag">EMBEDDED SYSTEMS &amp; HARDWARE</span>
-                <span class="case-status">Completed · Microcontroller</span>
+                <span class="service-tag">EMBEDDED SYSTEMS &amp; WEARABLE IOT</span>
+                <span class="case-status">Hardware Prototype · ESP32</span>
               </div>
-              <h3>ESP32 Sound Detection &amp; Alert System</h3>
+              <h3>Wearable ESP32 Sound Detection &amp; Haptic Alert Band</h3>
               <p class="case-summary">
-                Real-time acoustic threshold monitoring system built with an ESP32 microcontroller, analog microphone sensor module, 16x2 I2C LCD display, and multi-stage LED indicators.
+                Wearable assistive wrist-strap prototype built on an ESP32 microcontroller with an MH-series acoustic sensor module and coin vibration motor to convert ambient sound spikes into tactile haptic alerts.
               </p>
               <ul class="case-points">
-                <li><strong>Signal Sampling:</strong> Continuous ADC sampling in Embedded C/C++ with ambient noise calibration and threshold filtering.</li>
-                <li><strong>Hardware Feedback:</strong> Real-time status readout on an I2C LCD paired with visual LED alert states and serial telemetry.</li>
-                <li><strong>Circuit &amp; Validation:</strong> Verified schematic wiring, sensor calibration, and microcontroller interrupt handling.</li>
+                <li><strong>Acoustic Threshold Sensing:</strong> Continuous signal sampling from the MH microphone sensor module in Embedded C/C++ with potentiometer sensitivity tuning and noise filtering.</li>
+                <li><strong>Tactile Haptic Feedback:</strong> Triggers a coin vibration actuator stitched into the adjustable strap whenever ambient sound crosses calibrated alert thresholds.</li>
+                <li><strong>Compact Wearable Packaging:</strong> Integrated jumper harness, USB power input, and microcontroller mounting onto a flexible wrist band for hands-free field testing.</li>
               </ul>
-              <ul class="mini-tags"><li>ESP32</li><li>Embedded C/C++</li><li>Microphone Sensor</li><li>I2C LCD</li><li>Proteus</li></ul>
+              <ul class="mini-tags"><li>ESP32</li><li>Embedded C/C++</li><li>MH Sound Sensor</li><li>Haptic Motor</li><li>Wearable Hardware</li></ul>
               <div class="case-links">
                 <a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 <span>·</span>
-                <a href="#exploded-architectures">Technical Details ↓</a>
+                <a href="#exploded-architectures">Inspect System Layers ↓</a>
               </div>
             </article>
 
@@ -465,7 +465,7 @@
               <span class="issuer"><a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="inline-link">GitHub ↗</a></span>
             </li>
             <li>
-              <span><a href="#projects" data-nav="projects" class="inline-link">ESP32 Sound Detection — Embedded Systems Project</a> (ESP32, Microphone Sensor, I2C LCD &amp; LED)</span>
+              <span><a href="#projects" data-nav="projects" class="inline-link">Wearable ESP32 Sound Detection Band — Embedded Systems Prototype</a> (ESP32, MH Sound Sensor &amp; Haptic Motor)</span>
               <span class="issuer"><a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="inline-link">GitHub ↗</a></span>
             </li>
             <li>
@@ -539,7 +539,7 @@
     </footer>
   </div>
 
-  <script src="main.js?v=16"></script>
+  <script src="main.js?v=18"></script>
 
   <!-- PROJECT IMAGE LIGHTBOX MODAL -->
   <div id="img-lightbox" class="img-lightbox" hidden>
