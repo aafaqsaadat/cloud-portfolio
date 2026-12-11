@@ -157,46 +157,69 @@ h2{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
 @media (max-width:760px){.hero-pillars-3{grid-template-columns:1fr}}
 
 
+
 /* --- MOBILE & SMALL SCREEN OPTIMIZATION --- */
 .mobile-badge{display:none}
 @media (max-width:768px){
-  .container{padding:0 .85rem}
+  .container{padding:0 .9rem}
   .page-viewport{padding:.75rem 0 2.5rem}
-  .page-plane{padding:.65rem .35rem;border-radius:12px}
+  .page-plane{padding:.5rem .25rem;border-radius:12px}
 
-  /* 2-Row Topbar: Brand + Controls on Row 1, Single-Line Pill Nav on Row 2 */
-  .topbar-inner{height:auto !important;flex-wrap:wrap !important;padding:.55rem 0 !important;gap:.45rem !important}
+  /* Clean, borderless uniform topbar matching desktop */
+  .topbar-inner{height:auto !important;flex-wrap:wrap !important;padding:.55rem 0 !important;gap:.4rem !important}
   .brand{font-size:.82rem}
   .topbar-actions{margin-left:auto}
-  .nav{order:3;width:100%;display:flex !important;flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.4rem;padding:.45rem 0 .1rem;border-top:1px solid var(--border)}
-  .nav::-webkit-scrollbar{display:none}
-  .nav a{flex:0 0 auto !important;white-space:nowrap !important;font-size:.74rem !important;padding:.32rem .7rem;border-radius:99px;border:1px solid var(--border);background:var(--surface)}
-  .nav a.active{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+  .icon-btn{width:30px;height:30px;font-size:.82rem}
+  .nav{
+    order:3;width:100%;
+    display:flex !important;justify-content:space-between !important;align-items:center;
+    flex-wrap:nowrap !important;gap:.35rem;
+    padding:.45rem 0 .1rem;border-top:1px solid var(--border);
+  }
+  .nav a{
+    flex:0 0 auto !important;
+    background:transparent !important;border:0 !important;border-radius:0 !important;padding:.2rem 0 !important;
+    font-size:.71rem !important;letter-spacing:-.01em;white-space:nowrap !important;
+    color:var(--muted);
+  }
+  .nav a.active{
+    background:transparent !important;color:var(--text) !important;font-weight:600;
+    border-bottom:1.5px solid var(--text) !important;
+  }
 
-  /* Compact, high-impact mobile hero so section content is immediately visible */
-  .hero-compact{padding:.4rem 0 1.15rem;margin-bottom:1.25rem}
+  /* Uniform, proportional hero matching desktop layout */
+  .hero-compact{padding:.5rem 0 1.25rem;margin-bottom:1.25rem}
   .hero-main-row{align-items:center;gap:.75rem;margin-bottom:.75rem}
   .avatar{width:54px !important;height:54px !important}
-  h1{font-size:1.32rem !important;line-height:1.18}
-  .subtitle{font-size:.78rem !important;line-height:1.35;margin-top:.2rem}
-  .status-pill{font-size:.64rem;padding:.16rem .5rem}
-  .hero-pitch{font-size:.84rem;line-height:1.52;margin-bottom:.65rem}
-  .hero-pitch + .hero-pitch{display:none}
+  h1{font-size:1.32rem !important;line-height:1.15}
+  .hero-top-row{gap:.45rem}
+  .status-pill{font-size:.62rem;padding:.15rem .5rem}
+  .subtitle{font-size:.78rem !important;margin-top:.2rem}
+  .hero-pitch{font-size:.82rem;line-height:1.52;margin-bottom:.65rem}
+  .hero-pitch + .hero-pitch{display:block;font-size:.82rem;line-height:1.52;margin-top:0;margin-bottom:.85rem}
 
-  /* Horizontal swipeable 3-pillar strip on mobile instead of tall 3-card stack */
-  .hero-pillars-3{display:flex !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.6rem;margin-top:.75rem;padding-bottom:.2rem}
-  .hero-pillars-3::-webkit-scrollbar{display:none}
-  .hero-pillar-card{flex:0 0 78%;padding:.8rem .9rem}
-  .pillar-num{font-size:.7rem;margin-bottom:.3rem}
-  .hero-pillar-card p{font-size:.78rem;line-height:1.4}
+  /* Uniform 3-column grid (or crisp equal-height cards) matching desktop */
+  .hero-pillars-3{
+    display:grid !important;
+    grid-template-columns:repeat(3, minmax(0, 1fr)) !important;
+    gap:.45rem !important;margin-top:.75rem;
+  }
+  .hero-pillar-card{padding:.65rem .6rem !important;border-radius:10px}
+  .pillar-num{font-size:.62rem !important;line-height:1.25;margin-bottom:.3rem}
+  .hero-pillar-card p{font-size:.66rem !important;line-height:1.35}
 
-  .hero-closing-bar{margin-top:.85rem;padding-top:.75rem;flex-direction:column;align-items:flex-start;gap:.45rem}
-  .hero-closing-left strong{font-size:.86rem}
-  .hero-closing-links{font-size:.72rem;gap:.45rem}
+  /* Closing bar uniform with desktop */
+  .hero-closing-bar{
+    margin-top:.9rem;padding-top:.75rem;
+    flex-direction:row !important;align-items:center !important;justify-content:space-between !important;gap:.5rem;
+  }
+  .hero-closing-left{gap:.45rem}
+  .hero-closing-left strong{font-size:.8rem}
+  .hero-closing-links{font-size:.68rem;gap:.35rem}
 
-  /* Clean section cards & 3D stack fit */
+  /* Clean section headers & uniform cards */
   .section-head{margin-bottom:1rem;gap:.25rem}
-  h2{font-size:1.2rem}
+  h2{font-size:1.18rem}
   .hint{font-size:.68rem}
   .why-hero-box,.service-card,.project-card,.comp-col,.quick-brief,.cta-banner{padding:1rem}
   .cards-2col,.comparison-strip,.metrics-row,.skill-row{grid-template-columns:1fr;gap:.75rem}
