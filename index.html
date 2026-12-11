@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mir Aafaq Saadat — Full-Stack &amp; Cloud Solutions Engineer</title>
-  <meta name="description" content="Full-Stack & Cloud Solutions Engineer specializing in Web & Application Development, AWS Cloud Infrastructure, and AI & Business Automation." />
+  <title>Mir Aafaq Saadat — Full-Stack Developer | Cloud &amp; AI Solutions Engineer</title>
+  <meta name="description" content="Full-Stack Developer and Cloud & AI Solutions Engineer building secure web applications, AWS infrastructure, and business automation systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
-  <!-- OPTIONAL CINEMATIC INTRO (Triggered on demand via ↺ button) -->
-  <div id="intro-stage" class="intro-stage is-gone" aria-live="polite">
+  <!-- OPTIONAL CINEMATIC INTRO (Triggered on demand via ↺ button; never blocks entry) -->
+  <div id="intro-stage" class="intro-stage is-gone" aria-live="polite" hidden>
     <div class="intro-controls">
       <button id="intro-theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Light/Dark Mode">◐</button>
       <button id="skip-intro" class="skip-btn" type="button">Close Intro →</button>
@@ -20,9 +20,9 @@
 
     <div id="welcome-sheet" class="welcome-sheet">
       <div class="welcome-inner">
-        <span class="mono-tag">FULL-STACK &amp; CLOUD SOLUTIONS ENGINEER</span>
+        <span class="mono-tag">FULL-STACK DEVELOPER · CLOUD &amp; AI SOLUTIONS ENGINEER</span>
         <h1 class="welcome-title">Mir Aafaq Saadat</h1>
-        <p class="welcome-sub">Web &amp; Application Development · Cloud Infrastructure · AI &amp; Business Automation</p>
+        <p class="welcome-sub">Web &amp; Application Development · AWS Cloud &amp; Infrastructure · AI &amp; Workflow Automation</p>
         <button id="enter-btn" class="enter-btn" type="button">Launch System View →</button>
       </div>
       <div class="roll-shadow"></div>
@@ -32,9 +32,9 @@
       <canvas id="tunnel-canvas"></canvas>
       <div id="tunnel-identity" class="tunnel-identity">
         <img src="avatar.jpg" alt="Mir Aafaq Saadat" class="tunnel-avatar" />
-        <span class="mono-tag">FULL-STACK &amp; CLOUD SOLUTIONS ENGINEER</span>
+        <span class="mono-tag">FULL-STACK DEVELOPER · CLOUD &amp; AI SOLUTIONS ENGINEER</span>
         <h2>Mir Aafaq Saadat</h2>
-        <p id="warp-status" class="warp-label">Initializing system stack...</p>
+        <p id="warp-status" class="warp-label" hidden></p>
       </div>
     </div>
   </div>
@@ -44,7 +44,7 @@
     <canvas id="horizon-canvas"></canvas>
   </div>
 
-  <!-- MAIN PORTFOLIO (VISIBLE IMMEDIATELY ON LOAD) -->
+  <!-- MAIN PORTFOLIO (LOADS IMMEDIATELY ABOVE THE FOLD) -->
   <div id="app-shell" class="app-shell">
     <header class="topbar">
       <div class="container topbar-inner">
@@ -75,31 +75,34 @@
                 <h1>Mir Aafaq Saadat</h1>
                 <span class="status-pill"><span class="dot"></span>Available for Projects</span>
               </div>
-              <p class="subtitle">Full-Stack &amp; Cloud Solutions Engineer</p>
+              <p class="subtitle">Full-Stack Developer | Cloud &amp; AI Solutions Engineer</p>
             </div>
           </div>
 
           <p class="hero-pitch">
-            I design and build secure web applications, AWS cloud infrastructure, and AI-driven business automations that help startups and growing businesses operate reliably and scale with confidence.
+            I design and build secure web applications, cloud-powered systems, and AI-driven business solutions that help startups and growing businesses work smarter and scale faster.
+          </p>
+          <p class="hero-pitch" style="margin-top:-0.45rem;">
+            From developing responsive websites and deploying AWS infrastructure to automating business workflows and building data-driven dashboards, I turn technical challenges into practical, reliable solutions.
           </p>
 
           <div class="hero-cta-row">
-            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss a Project →</a>
+            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss Your Project →</a>
             <a href="#projects" data-nav="projects" class="btn btn-secondary">View Projects</a>
           </div>
 
           <div class="hero-pillars-3">
             <a href="#services" data-nav="services" class="hero-pillar-card">
               <span class="pillar-num">01 — Web &amp; Application Development</span>
-              <p>Modern, responsive websites and full-stack applications built for performance, usability and maintainability.</p>
+              <p>Modern, responsive websites and full-stack applications built for performance, usability and scalability.</p>
             </a>
             <a href="#projects" data-nav="projects" class="hero-pillar-card">
-              <span class="pillar-num">02 — Cloud Infrastructure &amp; Deployment</span>
+              <span class="pillar-num">02 — AWS Cloud &amp; Infrastructure</span>
               <p>AWS-powered architecture, cloud deployment, storage, authentication and serverless applications.</p>
             </a>
             <a href="#services" data-nav="services" class="hero-pillar-card">
-              <span class="pillar-num">03 — AI &amp; Business Automation</span>
-              <p>Workflow automation, API integrations and AI-assisted business processes that reduce manual overhead.</p>
+              <span class="pillar-num">03 — AI &amp; Workflow Automation</span>
+              <p>AI-powered workflows, business process automation, data analytics and intelligent digital solutions.</p>
             </a>
           </div>
 
@@ -109,7 +112,7 @@
               <span class="status-pill"><span class="dot"></span>Open to Work</span>
             </div>
             <div class="hero-closing-links">
-              <a href="#contact" data-nav="contact">Discuss a Project</a>
+              <a href="#contact" data-nav="contact">Discuss Your Project</a>
               <span>·</span>
               <a href="#projects" data-nav="projects">View Projects</a>
               <span>·</span>
@@ -122,7 +125,7 @@
         <section id="sec-why-me" class="view-section active">
           <div class="section-head">
             <div><span class="eyebrow">01 // ENGINEERING APPROACH</span><h2>Why Work With Me?</h2></div>
-            <p class="hint">Reliable software engineering, cloud architecture &amp; practical automation</p>
+            <p class="hint">Security-focused development, cost-conscious cloud architecture &amp; reliable delivery</p>
           </div>
 
           <div class="why-hero-box">
@@ -144,194 +147,321 @@
             </article>
 
             <article class="service-card">
-              <div class="service-head"><span class="service-num">ADVANTAGE 02</span><span class="service-tag">CLOUD INFRASTRUCTURE</span></div>
-              <h3>Scalable Setup &amp; Reduced Management Overhead</h3>
-              <p>Early-stage startups can avoid heavy upfront hardware investments by starting on pay-as-you-go cloud architecture. I design AWS deployments with automated workflows that provide reduced infrastructure management through automation as usage grows.</p>
-            </article>
-
-            <article class="service-card">
-              <div class="service-head"><span class="service-num">ADVANTAGE 03</span><span class="service-tag">AI SEARCH VISIBILITY</span></div>
+              <div class="service-head"><span class="service-num">ADVANTAGE 02</span><span class="service-tag">AI SEARCH VISIBILITY</span></div>
               <h3>Make Your Business Easier to Discover</h3>
               <p>Improve your website's content structure, topical relevance and technical SEO to strengthen its visibility across traditional search engines and emerging AI-powered discovery platforms.</p>
             </article>
 
             <article class="service-card">
-              <div class="service-head"><span class="service-num">ADVANTAGE 04</span><span class="service-tag">BUSINESS INTELLIGENCE</span></div>
+              <div class="service-head"><span class="service-num">ADVANTAGE 03</span><span class="service-tag">BUSINESS INTELLIGENCE</span></div>
               <h3>Turn Business Data Into Better Decisions</h3>
               <p>Transform raw sales spreadsheets into clear dashboards and actionable insights. Analyze revenue by product, region, channel and time period to identify business trends and opportunities.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-head"><span class="service-num">ADVANTAGE 04</span><span class="service-tag">STARTUP &amp; BUSINESS GROWTH</span></div>
+              <h3>From Early Ideas to Digital Launch</h3>
+              <p>Support new businesses with market research, competitor analysis, digital presence and AI-assisted content production to help them establish and grow their online presence.</p>
+            </article>
+
+            <article class="service-card" style="grid-column: 1 / -1;">
+              <div class="service-head"><span class="service-num">ADVANTAGE 05</span><span class="service-tag">COST-CONSCIOUS CLOUD ARCHITECTURE</span></div>
+              <h3>Scalable Cloud Setup &amp; Automated Infrastructure Management</h3>
+              <p>Early-stage startups can avoid heavy upfront hardware investments by starting on pay-as-you-go AWS architecture. I design cloud deployments with automated scaling and monitoring that support cost-conscious cloud architecture and automated infrastructure management as usage grows.</p>
             </article>
           </div>
 
           <div class="comparison-strip">
             <div class="comp-col comp-good">
-              <span class="mono-tag">CORE ENGINEERING PRINCIPLES</span>
+              <span class="mono-tag">ENGINEERING &amp; DELIVERY STANDARDS</span>
               <ul>
-                <li>✓ Security-conscious implementation, auth &amp; data validation</li>
-                <li>✓ Scoped delivery timelines matched to project complexity</li>
-                <li>✓ Reduced infrastructure management through automation</li>
+                <li>✓ Rapid Web Development &amp; Security-Focused Development</li>
+                <li>✓ Project-Based Delivery scoped to real technical requirements</li>
+                <li>✓ Cost-Conscious Cloud Architecture &amp; Automated Infrastructure Management</li>
               </ul>
             </div>
             <div class="comp-col comp-good">
-              <span class="mono-tag">STARTUP LAUNCH &amp; GROWTH SUPPORT</span>
+              <span class="mono-tag">VISIBILITY, ANALYTICS &amp; LAUNCH SUPPORT</span>
               <ul>
-                <li>✓ Multi-dimensional sales analytics across product, region &amp; time</li>
-                <li>✓ Technical SEO &amp; structured content for AI search visibility</li>
-                <li>✓ Market research &amp; AI-assisted content workflows</li>
+                <li>✓ Organic Search Visibility via technical SEO, GEO &amp; AEO</li>
+                <li>✓ Multi-dimensional sales dashboards across product, region &amp; time</li>
+                <li>✓ Competitor research &amp; Creative Ad Testing for new launches</li>
               </ul>
             </div>
           </div>
 
           <div class="cta-banner">
             <div>
-              <strong>Have a web application, cloud setup, or automation project in mind?</strong>
-              <span>Share your requirements to discuss scope, architecture, and timeline.</span>
+              <strong>Ready to take your project from idea to production?</strong>
+              <span>Let’s discuss scope, architecture, and realistic project-based delivery.</span>
             </div>
-            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss a Project →</a>
+            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss Your Project →</a>
           </div>
         </section>
 
-        <!-- SECTION 2: EXPLODED ARCHITECTURES -->
+        <!-- SECTION 2: FEATURED PROJECTS & EXPLODED ARCHITECTURES -->
         <section id="sec-projects" class="view-section">
           <div class="section-head">
-            <div><span class="eyebrow">02 // ENGINEERED SYSTEMS</span><h2>Exploded System Architectures</h2></div>
-            <p class="hint">Hover or tap any card to inspect its 3D architectural layers</p>
+            <div><span class="eyebrow">02 // CASE STUDIES &amp; SYSTEM ARCHITECTURE</span><h2>Featured Projects &amp; Systems</h2></div>
+            <p class="hint">Implemented case studies and interactive 3D architecture breakdowns</p>
+          </div>
+
+          <div class="tier-header">
+            <span class="mono-tag">FEATURED ENGINEERING CASE STUDIES</span>
+          </div>
+          <div class="case-studies-grid">
+            <article class="case-card">
+              <div class="case-top">
+                <span class="service-tag">AWS SERVERLESS APPLICATION</span>
+                <span class="case-status">Completed · Cloud Architecture</span>
+              </div>
+              <h3>CloudDrive — Serverless Cloud Storage Platform</h3>
+              <p class="case-summary">
+                Full-stack serverless file storage and sharing application built on AWS, featuring user authentication, presigned object uploads, metadata indexing, and automated lifecycle policies.
+              </p>
+              <ul class="case-points">
+                <li><strong>Authentication &amp; Access:</strong> Amazon Cognito user pools with scoped IAM roles and JWT-authorized API Gateway endpoints.</li>
+                <li><strong>Storage &amp; Database:</strong> Amazon S3 bucket isolation with presigned URLs and DynamoDB metadata indexing for fast file queries.</li>
+                <li><strong>Serverless Compute:</strong> Event-driven AWS Lambda functions in Python/Node.js handling upload validation and file operations.</li>
+              </ul>
+              <ul class="mini-tags"><li>AWS S3</li><li>Lambda</li><li>API Gateway</li><li>Cognito</li><li>DynamoDB</li><li>React</li></ul>
+              <div class="case-links">
+                <a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <span>·</span>
+                <a href="#exploded-architectures">Inspect 3D Architecture ↓</a>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <div class="case-top">
+                <span class="service-tag">EMBEDDED SYSTEMS &amp; IOT</span>
+                <span class="case-status">Completed · Hardware &amp; Firmware</span>
+              </div>
+              <h3>ESP32 Sound Detection &amp; Alert System</h3>
+              <p class="case-summary">
+                Real-time acoustic threshold monitoring system using an ESP32 microcontroller, analog microphone sensor module, 16x2 I2C LCD display, and multi-stage LED indicators.
+              </p>
+              <ul class="case-points">
+                <li><strong>Signal Sampling:</strong> Continuous ADC sampling in Embedded C/C++ with noise-floor calibration and peak threshold filtering.</li>
+                <li><strong>Hardware Feedback:</strong> Real-time dB-level status output on LCD display paired with visual LED alert states and serial telemetry.</li>
+                <li><strong>Circuit &amp; Simulation:</strong> Verified schematic wiring, sensor calibration, and microcontroller interrupt handling.</li>
+              </ul>
+              <ul class="mini-tags"><li>ESP32</li><li>Embedded C/C++</li><li>Microphone Sensor</li><li>I2C LCD</li><li>Proteus</li></ul>
+              <div class="case-links">
+                <a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <span>·</span>
+                <a href="#exploded-architectures">Technical Details ↓</a>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <div class="case-top">
+                <span class="service-tag">DATA ANALYTICS &amp; REPORTING</span>
+                <span class="case-status">Completed · BI Pipeline</span>
+              </div>
+              <h3>Multi-Dimensional Business Sales Analytics Dashboard</h3>
+              <p class="case-summary">
+                End-to-end sales data cleaning, SQL aggregation, and interactive reporting dashboard analyzing revenue performance across product categories, regions, channels, and monthly periods.
+              </p>
+              <ul class="case-points">
+                <li><strong>Data Preparation:</strong> Python (Pandas) and SQL pipelines normalizing raw CSV/Excel transaction exports and handling missing records.</li>
+                <li><strong>KPI Modeling:</strong> Cohort retention, regional revenue breakdown, category margin contribution, and period-over-period growth metrics.</li>
+                <li><strong>Decision Reporting:</strong> Structured visual views enabling non-technical founders to spot seasonal trends and underperforming SKUs.</li>
+              </ul>
+              <ul class="mini-tags"><li>Python</li><li>Pandas</li><li>SQL</li><li>MySQL</li><li>Data Visualization</li></ul>
+              <div class="case-links">
+                <a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <span>·</span>
+                <a href="#contact" data-nav="contact">Request Sample Walkthrough →</a>
+              </div>
+            </article>
+          </div>
+
+          <div id="exploded-architectures" class="tier-header" style="margin-top:2.25rem;">
+            <span class="mono-tag">INTERACTIVE 3D LAYER BREAKDOWNS // HOVER OR TAP TO EXPLODE</span>
           </div>
           <div id="projects-grid" class="projects-grid"></div>
         </section>
 
-        <!-- SECTION 3: RESTRUCTURED SERVICES (PRIMARY VS ADDITIONAL) -->
+        <!-- SECTION 3: REORGANIZED TWO-TIER SERVICES -->
         <section id="sec-services" class="view-section">
           <div class="section-head">
             <div><span class="eyebrow">03 // CAPABILITIES &amp; OFFERINGS</span><h2>Services</h2></div>
-            <p class="hint">Core full-stack &amp; cloud engineering, supported by analytics and growth services</p>
+            <p class="hint">Primary engineering specializations first, supported by business growth &amp; analytics services</p>
           </div>
 
           <div class="tier-header">
-            <span class="mono-tag">PRIMARY SERVICES // CORE ENGINEERING SPECIALIZATIONS</span>
+            <span class="mono-tag">PRIMARY ENGINEERING SERVICES</span>
           </div>
-          <div class="cards-2col" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <div class="cards-3col">
             <article class="service-card">
-              <div class="service-head"><span class="service-num">01</span><span class="service-tag">CORE SPECIALIZATION</span></div>
+              <div class="service-head"><span class="service-num">01</span><span class="service-tag">PRIMARY ENGINEERING</span></div>
               <h3>Web &amp; Application Development</h3>
-              <p>Business websites, landing pages, full-stack applications and dashboards built with clean architecture, authentication, and responsive UI.</p>
-              <ul class="mini-tags"><li>React &amp; Node.js</li><li>Full-Stack Apps</li><li>Dashboards</li></ul>
+              <p>Business websites, landing pages, React applications and custom dashboards engineered for security-focused development and maintainability.</p>
+              <ul class="mini-tags"><li>React &amp; Node.js</li><li>Custom Dashboards</li><li>Project-Based Delivery</li></ul>
             </article>
 
             <article class="service-card">
-              <div class="service-head"><span class="service-num">02</span><span class="service-tag">CORE SPECIALIZATION</span></div>
-              <h3>Cloud Infrastructure &amp; Deployment</h3>
-              <p>AWS infrastructure, serverless applications, authentication, storage and deployment designed for reliability and reduced infrastructure management through automation.</p>
-              <ul class="mini-tags"><li>AWS Serverless</li><li>Auth &amp; Storage</li><li>Cloud Deployment</li></ul>
+              <div class="service-head"><span class="service-num">02</span><span class="service-tag">PRIMARY ENGINEERING</span></div>
+              <h3>AWS Cloud &amp; Infrastructure</h3>
+              <p>Cloud deployment, serverless backends, storage, databases and authentication built with cost-conscious cloud architecture and automated infrastructure management.</p>
+              <ul class="mini-tags"><li>AWS Serverless</li><li>Auth &amp; Databases</li><li>Automated Management</li></ul>
             </article>
 
             <article class="service-card">
-              <div class="service-head"><span class="service-num">03</span><span class="service-tag">CORE SPECIALIZATION</span></div>
-              <h3>AI &amp; Business Automation</h3>
-              <p>Workflow automation, API integrations and AI-assisted business processes that connect tools and eliminate repetitive manual tasks.</p>
-              <ul class="mini-tags"><li>n8n Workflows</li><li>API Integrations</li><li>AI Processes</li></ul>
+              <div class="service-head"><span class="service-num">03</span><span class="service-tag">PRIMARY ENGINEERING</span></div>
+              <h3>AI &amp; Workflow Automation</h3>
+              <p>Business process automation, API integrations and AI-assisted workflows that connect internal tools and reduce repetitive operational work.</p>
+              <ul class="mini-tags"><li>n8n Automation</li><li>REST APIs</li><li>AI Workflows</li></ul>
             </article>
           </div>
 
           <div class="tier-header" style="margin-top:2rem;">
-            <span class="mono-tag">ADDITIONAL SERVICES // DATA, VISIBILITY &amp; LAUNCH SUPPORT</span>
+            <span class="mono-tag">ADDITIONAL BUSINESS SERVICES</span>
           </div>
-          <div class="cards-2col" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <div class="cards-3col">
             <article class="service-card">
               <div class="service-head"><span class="service-num">04</span><span class="service-tag">ADDITIONAL SERVICE</span></div>
               <h3>Business Intelligence &amp; Analytics</h3>
-              <p>Sales analysis, reporting and multi-dimensional business dashboards across product, region, channel, and time period.</p>
-              <ul class="mini-tags"><li>Sales Analytics</li><li>Python &amp; SQL</li><li>BI Dashboards</li></ul>
+              <p>Sales data analysis, dashboards and reporting across product lines, regions, channels, and time periods.</p>
+              <ul class="mini-tags"><li>Sales Analysis</li><li>Python &amp; SQL</li><li>Reporting Dashboards</li></ul>
             </article>
 
             <article class="service-card">
               <div class="service-head"><span class="service-num">05</span><span class="service-tag">ADDITIONAL SERVICE</span></div>
               <h3>AI SEO &amp; Search Visibility</h3>
-              <p>Technical SEO, content structure, GEO and AEO to strengthen discoverability across search engines and AI-powered discovery platforms.</p>
-              <ul class="mini-tags"><li>Technical SEO</li><li>GEO &amp; AEO</li><li>Content Structure</li></ul>
+              <p>GEO, AEO, technical SEO and content optimization to strengthen organic search visibility across search engines and AI discovery platforms.</p>
+              <ul class="mini-tags"><li>Technical SEO</li><li>GEO &amp; AEO</li><li>Organic Search Visibility</li></ul>
             </article>
 
             <article class="service-card">
               <div class="service-head"><span class="service-num">06</span><span class="service-tag">ADDITIONAL SERVICE</span></div>
-              <h3>Startup Research &amp; Creative Solutions</h3>
-              <p>Market research, competitor analysis and AI-assisted UGC content production to help new ventures establish their digital presence.</p>
-              <ul class="mini-tags"><li>Market Research</li><li>Competitor Audit</li><li>AI-Assisted UGC</li></ul>
+              <h3>Startup Research &amp; Creative Content</h3>
+              <p>Market research, competitor analysis and AI-assisted advertising content for structured Creative Ad Testing during early launches.</p>
+              <ul class="mini-tags"><li>Market Research</li><li>Competitor Analysis</li><li>Creative Ad Testing</li></ul>
             </article>
           </div>
 
           <div class="cta-banner">
             <div>
-              <strong>Looking for full-stack development, AWS deployment, or workflow automation?</strong>
-              <span>Let’s discuss your project requirements and next steps.</span>
+              <strong>Have a web development, AWS infrastructure, or automation project in mind?</strong>
+              <span>Let’s discuss your requirements and scope a practical solution.</span>
             </div>
-            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss a Project →</a>
+            <a href="#contact" data-nav="contact" class="btn btn-primary">Discuss Your Project →</a>
           </div>
         </section>
 
-        <!-- SECTION 4: AUDITED 3-TIER TECHNICAL STACK -->
+        <!-- SECTION 4: AUDITED TECHNICAL MATRIX -->
         <section id="sec-skills" class="view-section">
           <div class="section-head">
             <div><span class="eyebrow">04 // TECHNICAL MATRIX</span><h2>Skills &amp; Proficiency</h2></div>
-            <p class="hint">Organized honestly by depth of hands-on implementation</p>
+            <p class="hint">Categorized by hands-on implementation vs. working knowledge</p>
           </div>
           <div class="skills-table">
             <div class="skill-row">
-              <div class="skill-cat">Strongest Hands-On Skills</div>
-              <div class="skill-val"><strong>AWS</strong> (S3, Lambda, API Gateway, Cognito, DynamoDB, EC2, RDS, IAM, VPC), <strong>React</strong>, <strong>Node.js</strong>, <strong>Python</strong>, <strong>SQL</strong>, <strong>Linux</strong></div>
+              <div class="skill-cat">Cloud &amp; Infrastructure</div>
+              <div class="skill-val">AWS (S3, Lambda, API Gateway, Cognito, DynamoDB, EC2, RDS, IAM, VPC, CloudFront, CloudWatch), Linux Server Administration</div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-cat">Web Development</div>
+              <div class="skill-val">React, Node.js, REST APIs, HTML5, CSS3, JavaScript</div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-cat">Programming</div>
+              <div class="skill-val">Python, C++, Java, C, SQL</div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-cat">Automation &amp; AI</div>
+              <div class="skill-val">n8n Workflow Automation, API Integrations, Prompt Engineering</div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-cat">Data &amp; Databases</div>
+              <div class="skill-val">MySQL, DynamoDB, PostgreSQL (AWS RDS), SQL, Pandas</div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-cat">Embedded Systems</div>
+              <div class="skill-val">ESP32, Arduino, Proteus, Hardware Sensor Integration</div>
             </div>
             <div class="skill-row">
               <div class="skill-cat">Working Knowledge</div>
-              <div class="skill-val">Docker, CI/CD Pipelines, n8n Workflow Automation, REST APIs, HTML5/CSS3, Git &amp; GitHub, Cloud Deployment</div>
-            </div>
-            <div class="skill-row">
-              <div class="skill-cat">Additional Technologies</div>
-              <div class="skill-val">ESP32, Embedded C/C++, Computer Networking (Cisco Packet Tracer), C++, Java</div>
+              <div class="skill-val">Azure, GCP, Docker, Kubernetes, Terraform, Workato, CI/CD Pipelines, Cisco Packet Tracer</div>
             </div>
           </div>
         </section>
 
-        <!-- SECTION 5: VERIFIABLE CREDENTIALS & BENCHMARKS -->
+        <!-- SECTION 5: CREDENTIALS & SELECTED ENGINEERING PROJECTS -->
         <section id="sec-certifications" class="view-section">
           <div class="section-head">
-            <div><span class="eyebrow">05 // VERIFIED TRACK RECORD</span><h2>Credentials &amp; Milestones</h2></div>
-            <p class="hint">Verifiable certifications &amp; engineering benchmarks</p>
+            <div><span class="eyebrow">05 // VERIFIED CREDENTIALS</span><h2>Credentials &amp; Engineering Milestones</h2></div>
+            <p class="hint">Verifiable certifications, hands-on badges &amp; selected projects</p>
           </div>
 
           <div class="metrics-row">
             <div class="metric-box"><strong>500+</strong><span>Algorithmic &amp; DSA Problems Solved (Python, C++, Java, SQL)</span></div>
             <a href="https://www.credly.com/users/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="metric-box metric-link">
               <strong>21 ↗</strong>
-              <span>AWS Skill Builder Hands-On Badges (Click to Verify)</span>
+              <span>AWS Skill Builder Hands-On Badges (Verify on Credly)</span>
             </a>
-            <div class="metric-box"><strong>6+ AWS</strong><span>Production Services Integrated in Serverless CloudDrive Architecture</span></div>
+            <div class="metric-box"><strong>6+ AWS</strong><span>Services Integrated in Serverless CloudDrive Architecture</span></div>
           </div>
 
-          <ul class="cert-list">
-            <li><span>AWS Cloud Technical Essentials</span><span class="issuer">Amazon Web Services</span></li>
-            <li><span>AI SEO with Traffic from LLM, SEO, GEO &amp; AEO</span><span class="issuer">Coursera</span></li>
-            <li><span>Hands-On Automation with n8n &amp; Workato</span><span class="issuer">Coursera</span></li>
-            <li><span>Prompt Engineering for ChatGPT</span><span class="issuer">Vanderbilt University</span></li>
+          <div class="tier-header" style="margin-top:1.75rem;">
+            <span class="mono-tag">SELECTED ENGINEERING PROJECTS</span>
+          </div>
+          <ul class="cert-list" style="margin-top:0;">
+            <li>
+              <span><a href="#projects" data-nav="projects" class="inline-link">CloudDrive — AWS Cloud Application</a> (S3, Lambda, API Gateway, Cognito, DynamoDB)</span>
+              <span class="issuer"><a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="inline-link">GitHub ↗</a></span>
+            </li>
+            <li>
+              <span><a href="#projects" data-nav="projects" class="inline-link">ESP32 Sound Detection — Embedded Systems Project</a> (ESP32, Microphone Sensor, LCD &amp; LED)</span>
+              <span class="issuer"><a href="https://github.com/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="inline-link">GitHub ↗</a></span>
+            </li>
+          </ul>
+
+          <div class="tier-header" style="margin-top:1.75rem;">
+            <span class="mono-tag">CERTIFICATIONS &amp; TRAINING</span>
+          </div>
+          <ul class="cert-list" style="margin-top:0;">
+            <li>
+              <span><a href="https://www.credly.com/users/aafaqsaadat" target="_blank" rel="noopener noreferrer" class="inline-link">AWS Cloud Technical Essentials ↗</a></span>
+              <span class="issuer">Amazon Web Services</span>
+            </li>
+            <li>
+              <span><a href="https://www.linkedin.com/in/aafaqsaadat/" target="_blank" rel="noopener noreferrer" class="inline-link">AI SEO with Traffic from LLM, SEO, GEO &amp; AEO ↗</a></span>
+              <span class="issuer">Coursera</span>
+            </li>
+            <li>
+              <span><a href="https://www.linkedin.com/in/aafaqsaadat/" target="_blank" rel="noopener noreferrer" class="inline-link">Hands-On Automation with n8n &amp; Workato ↗</a></span>
+              <span class="issuer">Coursera</span>
+            </li>
+            <li>
+              <span><a href="https://www.linkedin.com/in/aafaqsaadat/" target="_blank" rel="noopener noreferrer" class="inline-link">Prompt Engineering for ChatGPT ↗</a></span>
+              <span class="issuer">Vanderbilt University</span>
+            </li>
           </ul>
         </section>
 
-        <!-- SECTION 6: CONTACT -->
+        <!-- SECTION 6: ALIGNED CONTACT SECTION -->
         <section id="sec-contact" class="view-section">
-          <span class="eyebrow">06 // DIRECT INQUIRIES</span>
-          <h2>Discuss a Project</h2>
-          <p class="lead">Select a service below to start a direct conversation on WhatsApp or Email regarding scope, architecture, and timeline.</p>
+          <span class="eyebrow">06 // LET'S WORK TOGETHER</span>
+          <h2>Have a business challenge or project in mind?</h2>
+          <p class="lead">Let's discuss how web development, cloud technology and automation can help you build, improve or scale your business.</p>
+          <p style="margin:-0.75rem 0 1.25rem;"><span class="status-pill"><span class="dot"></span>Available for freelance projects</span></p>
 
           <div class="quick-brief">
-            <label for="service-select" class="mono-tag" style="margin-bottom:.4rem;">SELECT SERVICE AREA</label>
+            <label for="service-select" class="mono-tag" style="margin-bottom:.4rem;">SELECT PROJECT AREA</label>
             <div class="brief-controls">
               <select id="service-select" class="service-select">
                 <option value="Web & Application Development">01 — Web &amp; Application Development</option>
-                <option value="Cloud Infrastructure & AWS Deployment">02 — Cloud Infrastructure &amp; Deployment</option>
-                <option value="AI & Business Automation">03 — AI &amp; Business Automation</option>
-                <option value="Business Intelligence & Sales Analytics">04 — Business Intelligence &amp; Analytics</option>
+                <option value="AWS Cloud & Infrastructure">02 — AWS Cloud &amp; Infrastructure</option>
+                <option value="AI & Workflow Automation">03 — AI &amp; Workflow Automation</option>
+                <option value="Business Intelligence & Analytics">04 — Business Intelligence &amp; Analytics</option>
                 <option value="AI SEO & Search Visibility">05 — AI SEO &amp; Search Visibility</option>
-                <option value="Startup Research & Creative Solutions">06 — Startup Research &amp; Creative Solutions</option>
+                <option value="Startup Research & Creative Content">06 — Startup Research &amp; Creative Content</option>
               </select>
-              <a id="whatsapp-cta" href="https://wa.me/919541432788?text=Hi%20Aafaq%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-primary">WhatsApp Direct ↗</a>
-              <a id="email-cta" href="mailto:aafaqsaadat@gmail.com?subject=Project%20Inquiry" class="btn btn-secondary">Send Email ↗</a>
+              <a id="whatsapp-cta" href="https://wa.me/919541432788?text=Hi%20Aafaq%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Discuss Your Project ↗</a>
+              <a id="email-cta" href="mailto:aafaqsaadat@gmail.com?subject=Project%20Inquiry" class="btn btn-secondary">Send an Email ↗</a>
             </div>
           </div>
 
@@ -349,11 +479,11 @@
     <footer class="footer">
       <div class="container footer-inner">
         <span>© <span id="year"></span> Mir Aafaq Saadat</span>
-        <span>Full-Stack &amp; Cloud Solutions Engineer</span>
+        <span>Full-Stack Developer | Cloud &amp; AI Solutions Engineer</span>
       </div>
     </footer>
   </div>
 
-  <script src="main.js?v=8"></script>
+  <script src="main.js?v=9"></script>
 </body>
 </html>

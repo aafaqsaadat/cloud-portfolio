@@ -239,3 +239,18 @@ h2{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
   .service-select,.brief-controls .btn,.hero-actions .btn{width:100%;justify-content:center}
   .cert-list li{flex-direction:column;gap:.2rem}
 }
+
+/* CASE STUDIES, SERVICE TIERS & CLICKABLE VERIFICATION LINKS */
+.cards-3col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.case-studies-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.case-card{border:1px solid var(--border);border-radius:12px;padding:1.25rem;background:var(--surface);display:flex;flex-direction:column;gap:.75rem}
+.case-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.case-status{font-family:var(--mono);font-size:.66rem;color:var(--muted)}
+.case-card h3{margin:0;font-size:1.02rem;line-height:1.35}
+.case-summary{margin:0;font-size:.84rem;color:var(--muted);line-height:1.55}
+.case-points{margin:0;padding-left:1.05rem;display:flex;flex-direction:column;gap:.4rem;font-size:.8rem;color:var(--muted);line-height:1.48}
+.case-points strong{color:var(--text);font-weight:600}
+.case-links{margin-top:auto;padding-top:.65rem;border-top:1px solid var(--border);display:flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.74rem}
+.case-links a,.inline-link{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border-strong)}
+.case-links a:hover,.inline-link:hover{border-bottom-color:var(--text)}
+@media (max-width:920px){.cards-3col,.case-studies-grid{grid-template-columns:1fr}}
