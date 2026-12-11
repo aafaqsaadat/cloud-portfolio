@@ -242,7 +242,7 @@ h2{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
 
 /* CASE STUDIES, SERVICE TIERS & CLICKABLE VERIFICATION LINKS */
 .cards-3col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.case-studies-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.case-studies-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .case-card{border:1px solid var(--border);border-radius:12px;padding:1.25rem;background:var(--surface);display:flex;flex-direction:column;gap:.75rem}
 .case-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .case-status{font-family:var(--mono);font-size:.66rem;color:var(--muted)}
@@ -254,3 +254,16 @@ h2{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
 .case-links a,.inline-link{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border-strong)}
 .case-links a:hover,.inline-link:hover{border-bottom-color:var(--text)}
 @media (max-width:920px){.cards-3col,.case-studies-grid{grid-template-columns:1fr}}
+
+/* PROJECT CASE STUDY SCREENSHOTS & LIGHTBOX */
+.case-media{position:relative;margin:0 0 .25rem;border-radius:9px;overflow:hidden;border:1px solid var(--border);aspect-ratio:16/9;background:var(--bg);cursor:zoom-in}
+.case-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.case-media:hover img{transform:scale(1.03)}
+.zoom-badge{position:absolute;right:.55rem;bottom:.55rem;font-family:var(--mono);font-size:.62rem;padding:.2rem .5rem;border-radius:6px;background:rgba(12,12,14,.82);color:#f5f5f5;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.img-lightbox{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:1.25rem}
+.img-lightbox[hidden]{display:none}
+.lightbox-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.84);backdrop-filter:blur(6px)}
+.lightbox-dialog{position:relative;z-index:1;margin:0;max-width:920px;width:100%;background:var(--surface);border:1px solid var(--border-strong);border-radius:14px;padding:.85rem;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.lightbox-dialog img{width:100%;max-height:74vh;object-fit:contain;border-radius:8px;display:block;background:#0a0a0c}
+.lightbox-dialog figcaption{margin-top:.65rem;font-family:var(--mono);font-size:.76rem;color:var(--muted);text-align:center}
+.lightbox-close{position:absolute;top:1.25rem;right:1.25rem;width:32px;height:32px;border-radius:99px;border:1px solid rgba(255,255,255,.2);background:rgba(15,15,18,.85);color:#fff;cursor:pointer;font-size:.85rem}
