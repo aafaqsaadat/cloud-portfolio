@@ -394,7 +394,7 @@
         const depthOrder = total - 1 - idx;
         return '<div class="layer-plate" style="--z-collapsed:' + (depthOrder * 2) + 'px; --z-exploded:' + (depthOrder * 54) + 'px; --op-collapsed:' + (idx === 0 ? 1 : 0.35) + ';">' +
           '<div class="layer-head"><span class="layer-name">' + layer.name + '</span><span class="layer-tech">' + layer.tech + '</span></div>' +
-          '<p class="layer-desc">' + layer.desc + '</p>' +
+          '<p class="layer-desc">' + layer.desc + '</p><span class="mobile-badge">' + layer.badge + '</span>' +
           '<div class="layer-callout" aria-hidden="true"><span class="callout-line"></span><span class="callout-tag">' + layer.badge + '</span></div>' +
         '</div>';
       }).join('');
