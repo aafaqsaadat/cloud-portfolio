@@ -8,11 +8,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=10" />
+  <link rel="stylesheet" href="style.css?v=11" />
 </head>
 <body>
-  <!-- OPTIONAL VISUAL INTRO (Never blocks entry; triggered only on user click) -->
-  <div id="intro-stage" class="intro-stage is-gone" aria-live="polite" hidden style="display:none;">
+  <!-- OPENING CINEMATIC INTRO (Plays on arrival with instant Skip Intro option) -->
+  <div id="intro-stage" class="intro-stage" aria-live="polite">
     <div class="intro-controls">
       <button id="intro-theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Light/Dark Mode">◐</button>
       <button id="skip-intro" class="skip-btn" type="button">Close Intro →</button>
@@ -34,7 +34,7 @@
         <img src="avatar.jpg" alt="Mir Aafaq Saadat" class="tunnel-avatar" />
         <span class="mono-tag">FULL-STACK DEVELOPER · CLOUD &amp; AI SOLUTIONS ENGINEER</span>
         <h2>Mir Aafaq Saadat</h2>
-        <p id="warp-status" class="warp-label" hidden style="display:none;"></p>
+        <p id="warp-status" class="warp-label"></p>
       </div>
     </div>
   </div>
@@ -495,6 +495,6 @@
     </footer>
   </div>
 
-  <script src="main.js?v=10"></script>
+  <script src="main.js?v=11"></script>
 </body>
 </html>
