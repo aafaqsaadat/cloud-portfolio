@@ -156,62 +156,62 @@ h2{margin:0;font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
 .hero-closing-links a:hover{text-decoration:underline}
 @media (max-width:760px){.hero-pillars-3{grid-template-columns:1fr}}
 
+
 /* --- MOBILE & SMALL SCREEN OPTIMIZATION --- */
 .mobile-badge{display:none}
 @media (max-width:768px){
-  /* 1. Reclaim horizontal screen width */
-  .container{padding:0 .9rem}
-  .page-viewport{padding:1rem 0 2.75rem}
-  .page-plane{padding:.85rem .65rem;border-radius:12px}
+  .container{padding:0 .85rem}
+  .page-viewport{padding:.75rem 0 2.5rem}
+  .page-plane{padding:.65rem .35rem;border-radius:12px}
 
-  /* 2. Clean 2-row sticky topbar with smooth horizontal pill nav */
-  .topbar-inner{height:auto;flex-wrap:wrap;padding:.6rem 0;gap:.5rem}
+  /* 2-Row Topbar: Brand + Controls on Row 1, Single-Line Pill Nav on Row 2 */
+  .topbar-inner{height:auto !important;flex-wrap:wrap !important;padding:.55rem 0 !important;gap:.45rem !important}
   .brand{font-size:.82rem}
   .topbar-actions{margin-left:auto}
-  .nav{order:3;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.45rem;padding:.25rem 0 .15rem;border-top:1px solid var(--border)}
+  .nav{order:3;width:100%;display:flex !important;flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.4rem;padding:.45rem 0 .1rem;border-top:1px solid var(--border)}
   .nav::-webkit-scrollbar{display:none}
-  .nav a{flex:0 0 auto;font-size:.76rem;padding:.35rem .72rem;border-radius:99px;border:1px solid var(--border);background:var(--surface);white-space:nowrap}
+  .nav a{flex:0 0 auto !important;white-space:nowrap !important;font-size:.74rem !important;padding:.32rem .7rem;border-radius:99px;border:1px solid var(--border);background:var(--surface)}
   .nav a.active{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
 
-  /* 3. Airy, well-proportioned mobile hero */
-  .hero-compact{padding:.65rem 0 1.5rem;margin-bottom:1.5rem}
-  .hero-main-row{align-items:flex-start;gap:.85rem}
-  .avatar{width:58px;height:58px}
-  h1{font-size:1.4rem;line-height:1.2}
-  .subtitle{font-size:.82rem;line-height:1.45}
-  .status-pill{font-size:.66rem;padding:.18rem .55rem}
-  .hero-pitch{font-size:.88rem;line-height:1.6}
-  .hero-pillars-3{gap:.65rem;margin-top:1rem}
-  .hero-pillar-card{padding:.95rem 1rem}
-  .hero-closing-bar{flex-direction:column;align-items:flex-start;gap:.65rem}
+  /* Compact, high-impact mobile hero so section content is immediately visible */
+  .hero-compact{padding:.4rem 0 1.15rem;margin-bottom:1.25rem}
+  .hero-main-row{align-items:center;gap:.75rem;margin-bottom:.75rem}
+  .avatar{width:54px !important;height:54px !important}
+  h1{font-size:1.32rem !important;line-height:1.18}
+  .subtitle{font-size:.78rem !important;line-height:1.35;margin-top:.2rem}
+  .status-pill{font-size:.64rem;padding:.16rem .5rem}
+  .hero-pitch{font-size:.84rem;line-height:1.52;margin-bottom:.65rem}
+  .hero-pitch + .hero-pitch{display:none}
 
-  /* 4. Uncrowded section headers & cards */
-  .section-head{margin-bottom:1.25rem;gap:.35rem}
-  h2{font-size:1.25rem}
-  .hint{font-size:.7rem}
-  .why-hero-box,.service-card,.project-card,.comp-col,.quick-brief,.cta-banner{padding:1.15rem}
-  .cards-2col,.comparison-strip,.metrics-row,.skill-row{grid-template-columns:1fr;gap:.85rem}
-  .skill-row{padding:.8rem 0;gap:.25rem}
+  /* Horizontal swipeable 3-pillar strip on mobile instead of tall 3-card stack */
+  .hero-pillars-3{display:flex !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:.6rem;margin-top:.75rem;padding-bottom:.2rem}
+  .hero-pillars-3::-webkit-scrollbar{display:none}
+  .hero-pillar-card{flex:0 0 78%;padding:.8rem .9rem}
+  .pillar-num{font-size:.7rem;margin-bottom:.3rem}
+  .hero-pillar-card p{font-size:.78rem;line-height:1.4}
 
-  /* 5. Mobile-fitted 3D Exploded Stack (no horizontal clipping + inline badges) */
-  .project-top{gap:.65rem}
-  .project-title{font-size:1.05rem}
-  .stage-viewport{height:245px;margin:.75rem 0;overflow:hidden}
-  .stack-3d{max-width:270px;height:142px}
-  .project-card:hover .stack-3d,.project-card.is-exploded .stack-3d{transform:rotateX(44deg) rotateZ(-18deg) scale(.78)}
-  .layer-plate{padding:.7rem .8rem}
-  .layer-name{font-size:.66rem}
-  .layer-tech{font-size:.62rem}
-  .layer-desc{font-size:.71rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero-closing-bar{margin-top:.85rem;padding-top:.75rem;flex-direction:column;align-items:flex-start;gap:.45rem}
+  .hero-closing-left strong{font-size:.86rem}
+  .hero-closing-links{font-size:.72rem;gap:.45rem}
+
+  /* Clean section cards & 3D stack fit */
+  .section-head{margin-bottom:1rem;gap:.25rem}
+  h2{font-size:1.2rem}
+  .hint{font-size:.68rem}
+  .why-hero-box,.service-card,.project-card,.comp-col,.quick-brief,.cta-banner{padding:1rem}
+  .cards-2col,.comparison-strip,.metrics-row,.skill-row{grid-template-columns:1fr;gap:.75rem}
+  .skill-row{padding:.75rem 0;gap:.2rem}
+
+  .stage-viewport{height:235px;margin:.65rem 0;overflow:hidden}
+  .stack-3d{max-width:265px;height:138px}
+  .project-card:hover .stack-3d,.project-card.is-exploded .stack-3d{transform:rotateX(44deg) rotateZ(-18deg) scale(.76)}
+  .layer-plate{padding:.65rem .75rem}
+  .layer-name{font-size:.64rem}
+  .layer-tech{font-size:.6rem}
+  .layer-desc{font-size:.7rem;line-height:1.32;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .layer-callout{display:none}
-  .mobile-badge{display:inline-block;align-self:flex-start;font-family:var(--mono);font-size:.6rem;padding:.12rem .45rem;border-radius:4px;background:var(--accent);color:var(--accent-fg)}
+  .mobile-badge{display:inline-block;align-self:flex-start;font-family:var(--mono);font-size:.58rem;padding:.1rem .4rem;border-radius:4px;background:var(--accent);color:var(--accent-fg)}
 
-  /* 6. Mobile intro tunnel & contact controls */
-  .welcome-sheet{padding:1.25rem}
-  .welcome-sub{font-size:.88rem}
-  .tunnel-identity{width:calc(100% - 2rem);padding:1.35rem 1.25rem}
-  .tunnel-avatar{width:76px;height:76px}
-  .tunnel-identity h2{font-size:1.35rem}
   .brief-controls,.hero-actions{flex-direction:column;align-items:stretch}
   .service-select,.brief-controls .btn,.hero-actions .btn{width:100%;justify-content:center}
   .cert-list li{flex-direction:column;gap:.2rem}
