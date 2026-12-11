@@ -481,3 +481,26 @@
     updateInquiryLinks();
   }
 })();
+
+
+// Project Image Lightbox
+(function(){
+  const box = document.getElementById('img-lightbox');
+  const img = document.getElementById('lightbox-img');
+  const cap = document.getElementById('lightbox-cap');
+  const closeBtn = document.getElementById('lightbox-close');
+  if (!box || !img) return;
+  document.querySelectorAll('.case-media, .zoom-trigger').forEach(fig => {
+    if (fig.classList.contains('zoom-trigger')) fig.addEventListener('click', e => e.preventDefault());
+    fig.addEventListener('click', () => {
+      img.src = fig.dataset.zoom || fig.querySelector('img').src;
+      img.alt = fig.dataset.caption || '';
+      cap.textContent = fig.dataset.caption || '';
+      box.removeAttribute('hidden');
+    });
+  });
+  const close = () => { box.setAttribute('hidden', ''); img.src = ''; };
+  closeBtn.addEventListener('click', close);
+  box.querySelector('.lightbox-backdrop').addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hasAttribute('hidden')) close(); });
+})();
