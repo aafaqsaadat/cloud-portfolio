@@ -550,5 +550,119 @@
       <figcaption id="lightbox-cap"></figcaption>
     </figure>
   </div>
+
+<!-- RAG AI Assistant Widget -->
+<style>
+  #rag-fab {
+    position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+    width: 56px; height: 56px; border-radius: 50%; border: 1px solid rgba(59,130,246,0.5);
+    background: linear-gradient(135deg, #0b1120 0%, #2563eb 100%);
+    color: #fff; font-size: 22px; cursor: pointer;
+    box-shadow: 0 8px 28px rgba(37,99,235,0.45);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  #rag-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(37,99,235,0.6); }
+  #rag-panel {
+    position: fixed; bottom: 92px; right: 24px; z-index: 9999;
+    width: 360px; max-width: calc(100vw - 32px); height: 480px;
+    display: none; flex-direction: column; overflow: hidden;
+    border-radius: 18px;
+    background: rgba(10, 14, 23, 0.88);
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    font-family: system-ui, -apple-system, sans-serif; color: #f8fafc;
+  }
+  #rag-panel.open { display: flex; }
+  #rag-header {
+    padding: 14px 16px; display: flex; justify-content: space-between; align-items: center;
+    background: linear-gradient(90deg, rgba(37,99,235,0.22), rgba(10,14,23,0.4));
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px; font-weight: 600;
+  }
+  #rag-close { background: none; border: none; color: #94a3b8; font-size: 18px; cursor: pointer; }
+  #rag-messages {
+    flex: 1; padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;
+    font-size: 13px; line-height: 1.5;
+  }
+  .rag-msg { padding: 10px 12px; border-radius: 12px; max-width: 85%; word-wrap: break-word; }
+  .rag-user { align-self: flex-end; background: #2563eb; color: #fff; }
+  .rag-bot { align-self: flex-start; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.08); }
+  .rag-src { display: block; margin-top: 6px; font-size: 11px; color: #60a5fa; }
+  #rag-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid rgba(255,255,255,0.08); }
+  #rag-input {
+    flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.05); color: #fff; font-size: 13px; outline: none;
+  }
+  #rag-send {
+    padding: 0 14px; border-radius: 10px; border: none; cursor: pointer; font-weight: 600;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff;
+  }
+</style>
+<button id="rag-fab" aria-label="Open AI Assistant">💬</button>
+<div id="rag-panel">
+  <div id="rag-header">
+    <span>Ask Aafaq's AI Assistant</span>
+    <button id="rag-close" aria-label="Close">×</button>
+  </div>
+  <div id="rag-messages">
+    <div class="rag-msg rag-bot">Hi! Ask me about Aafaq's AWS experience, featured projects, or freelance services.</div>
+  </div>
+  <form id="rag-form">
+    <input id="rag-input" type="text" placeholder="Ask a question..." autocomplete="off" required />
+    <button id="rag-send" type="submit">Send</button>
+  </form>
+</div>
+<script>
+  const API_URL = "https://rag-assistant-dted.onrender.com/chat";
+  const fab = document.getElementById("rag-fab");
+  const panel = document.getElementById("rag-panel");
+  const closeBtn = document.getElementById("rag-close");
+  const form = document.getElementById("rag-form");
+  const input = document.getElementById("rag-input");
+  const messages = document.getElementById("rag-messages");
+  fab.onclick = () => panel.classList.toggle("open");
+  closeBtn.onclick = () => panel.classList.remove("open");
+  function addMsg(text, cls, sources = []) {
+    const div = document.createElement("div");
+    div.className = `rag-msg ${cls}`;
+    div.textContent = text;
+    if (sources.length) {
+      const s = document.createElement("span");
+      s.className = "rag-src";
+      s.textContent = "Sources: " + sources.join(", ");
+      div.appendChild(s);
+    }
+    messages.appendChild(div);
+    messages.scrollTop = messages.scrollHeight;
+    return div;
+  }
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const question = input.value.trim();
+    if (!question) return;
+    input.value = "";
+    addMsg(question, "rag-user");
+    const thinking = addMsg("Thinking...", "rag-bot");
+    try {
+      const res = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question })
+      });
+      const data = await res.json();
+      thinking.textContent = data.answer || "Sorry, I couldn't generate a response.";
+      if (data.sources && data.sources.length) {
+        const s = document.createElement("span");
+        s.className = "rag-src";
+        s.textContent = "Sources: " + data.sources.join(", ");
+        thinking.appendChild(s);
+      }
+    } catch {
+      thinking.textContent = "Connection error—please try again in a moment.";
+    }
+  };
+</script>
+
 </body>
 </html>
