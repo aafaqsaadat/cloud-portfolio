@@ -623,6 +623,23 @@
   const messages = document.getElementById("rag-messages");
   fab.onclick = () => panel.classList.toggle("open");
   closeBtn.onclick = () => panel.classList.remove("open");
+  function setRichText(el, text) {
+    el.innerHTML = "";
+    const urlRegex = /(https?:\/\/[^\s]+)/g;
+    text.split(urlRegex).forEach(part => {
+      if (/^https?:\/\//.test(part)) {
+        const a = document.createElement("a");
+        a.href = part;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = part.includes("wa.me") ? "Chat on WhatsApp →" : part;
+        a.style.cssText = "color:#60a5fa;font-weight:600;text-decoration:underline;";
+        el.appendChild(a);
+      } else {
+        el.appendChild(document.createTextNode(part));
+      }
+    });
+  }
   function addMsg(text, cls, sources = []) {
     const div = document.createElement("div");
     div.className = `rag-msg ${cls}`;
@@ -651,7 +668,7 @@
         body: JSON.stringify({ question })
       });
       const data = await res.json();
-      thinking.textContent = data.answer || "Sorry, I couldn't generate a response.";
+      setRichText(thinking, data.answer || "Sorry, I couldn't generate a response.");
       if (data.sources && data.sources.length) {
         const s = document.createElement("span");
         s.className = "rag-src";
